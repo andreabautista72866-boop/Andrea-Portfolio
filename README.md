@@ -1,7 +1,5 @@
-# Andrea Bautista Rocha
-Engineering Portfolio for Andrea Bautista Rocha
 
-# Andrea Bautista Rocha
+# Andrea Bautista Rocha's Project Portfolio
 
 Third Year Mechanical Engineering Student | Cal Poly, San Luis Obispo
 
@@ -30,12 +28,12 @@ design, accelerometer testing
 
 Golfers with arthritis, hand pain, or reduced grip strength can have
 difficulty holding a golf club comfortably. Our team is developing an
-adaptive glove intended to help users grip a club for one- or two-handed
+adaptive glove intended to help users grip a club for two-handed
 swings.
 
 ### How the Glove Works
 
-The glove uses a BOA dial and lacing system to tighten material around the
+The glove uses a M3-BOA dial and lacing system to tighten material around the
 club. A ballistic nylon strip provides a durable gripping surface, while
 padding and a wrist brace support comfort and stability.
 
@@ -51,16 +49,24 @@ elastic material, padding, mesh, and Velcro. In the more recent prototype,
 the dial was positioned near the thumb to improve accessibility and
 ergonomics, with padding underneath to reduce pressure on the hand.
 
-### Testing and Next Steps
+### Testing
 
 I collected and analyzed accelerometer data to explore differences in swing
-acceleration with and without the glove. Our testing also includes gathering
-user feedback on the glove's comfort and usability.
-
-Future work includes refining the design, collecting more testing data,
-reducing manufacturing cost, and seeking feedback from end users.
+acceleration with and without the glove through a coded Arduino Uno and sleeve attachment. 
+Our testing also includes gathering user feedback on the glove's comfort and usability,
+compromising both qualitative and quantitative data to determine effectiveness.
 
 [Add a photo of the latest prototype and an image comparing earlier designs.]
+
+### Next Steps
+The new school year brings the challenge of redesigning the current prototype
+due to limited golf glove life, a bulky design along the palm of the hand,
+and general user difficulty with putting on the glove. The team is developing a
+corset-based sleeve that slides around a user's hand with a different lacing pattern,
+solving all the current issues.
+
+Future test work includes refining the design, collecting more testing data,
+reducing manufacturing cost, and seeking feedback from end users.
 
 ## Wind Power
 
