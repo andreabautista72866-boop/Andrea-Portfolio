@@ -1,9 +1,9 @@
-# andreabrportfolio
+# Andrea Bautista Rocha
 Engineering Portfolio for Andrea Bautista Rocha
 
 # Andrea Bautista Rocha
 
-Mechanical Engineering Student | Cal Poly, San Luis Obispo
+Third Year Mechanical Engineering Student | Cal Poly, San Luis Obispo
 
 I'm interested in hands-on mechanical design, prototyping, manufacturing,
 and testing. Below are a few projects I've worked on.
@@ -15,7 +15,7 @@ system for an A+B injection molding project. The system uses linear actuators
 to push two fluids through a Y-manifold. I investigated frame stability and
 actuator placement, considering the weight of the base and other components.
 
-**Tools:** SolidWorks, prototyping
+**Tools & Skills:** SolidWorks, finite element analysis, rapid prototyping, additive manufacturing
 
 [Add a photo or CAD image and more details about your contribution.]
 
@@ -24,6 +24,8 @@ actuator placement, considering the weight of the base and other components.
 As co-lead and testing lead, I helped develop prototypes for an
 arthritis-friendly golf glove and developed testing procedures and metrics
 for grip strength and comfort.
+
+**Tools & Skills:** Rapid prototyping, research, user-centered design
 
 [Add prototype photos and explain an iteration or test.]
 
