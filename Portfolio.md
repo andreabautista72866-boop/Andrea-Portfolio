@@ -15,7 +15,7 @@ solving puzzles and being active. Below are a few projects I've worked on!
 
 **Role:** Member  
 **Organization:** Cal Poly EMPOWER Student Association  
-**Tools & Skills:** SolidWorks, finite element analysis, rapid prototyping, additive manufacturing
+**Tools & Skills:** SolidWorks, finite element analysis, rapid prototyping, additive manufacturing 
 **Date:** Sept. 2026 - Present
 
 ### The Challenge
