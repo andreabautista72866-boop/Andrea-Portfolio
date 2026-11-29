@@ -4,11 +4,11 @@
 Third Year Mechanical Engineering Student | Cal Poly, San Luis Obispo
 
 I'm interested in hands-on mechanical design, prototyping, manufacturing,
-and testing. Below are a few projects I've worked on.
+and testing. Below are a few projects I've worked on!
 
 ## A+B Injection Molding Project
 
-**Role:** Member
+**Role:** Member  
 **Organization:** Cal Poly EMPOWER Student Association  
 **Tools & Skills:** SolidWorks, finite element analysis, rapid prototyping, additive manufacturing
 
