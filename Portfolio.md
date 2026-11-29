@@ -9,6 +9,7 @@ honing these skills through classes and projects.
 
 Outside of class and projects, I enjoy reading, meeting new people,
 solving puzzles and being active. Below are a few projects I've worked on!
+<img width="800" height="800" alt="1770093210425" src="https://github.com/user-attachments/assets/6bea79d8-4452-4669-9b85-9d3fb6612833" />
 
 
 ## A+B Injection Molding Project
