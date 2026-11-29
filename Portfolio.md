@@ -4,7 +4,11 @@
 Third Year Mechanical Engineering Student | Cal Poly, San Luis Obispo
 
 I'm interested in hands-on mechanical design, prototyping, manufacturing,
-and testing. Below are a few projects I've worked on!
+and product development. This coming semester I plan to continue on 
+honing these skills through classes and projects. 
+
+Outside of class and projects, I enjoy reading, meeting new people,
+solving puzzles and being active. Below are a few projects I've worked on!
 
 ## A+B Injection Molding Project
 
@@ -22,19 +26,34 @@ polymers for extrusion into molding units.
 ### The Big Idea
 
 The system uses linear actuators to push two viscous polymer fluids 
-through a Y-manifold. The system is held with a chassis made up of
+through a Y-manifold joint. The system is held with a chassis made up of
 four aluminum 80/20 beam legs and the base. Support pieces have been
-designed and printed with PLA and SolidWorks and fixed in place with
+designed and printed with PLA and SolidWorks, fixed in place with
 compatible screws.
 
 ### My Contributions
 
 I'm developing a gripping mechanism and exploring a modular fluid-delivery
-system for the project. Currently, the design has been fully designed I investigated frame stability and
-actuator placement, considering the weight of the base and other components.
+system for the project. Currently, the design has been fully designed and printed.
+Analysis is being performed through SolidWorks FEA and force gauge testing to
+determine whether the mechanism is "good enough" for the club's purposes.
+I am also investigating frame stability and actuator placement, considering the 
+weight of the base and other components. 
 
+I have also assisted in fluid testing of our current static mixer.
 
-[Add a photo or CAD image and more details about your contribution.]
+### Next Steps
+
+The group plans to continue with testing the fluids. A 10:1 ratio of A and B
+polymer fluids are being used, however both are very viscous so the mixing
+process is very slow. Curing time takes up to 10 hours. Finding a way to
+speed up the mixing process, possibly through heating, is being investigated.
+
+The automation and combination of the linear actuators is being configured by
+the electronics team. In the future, a control panel will be programmed
+where the user can press a few buttons to configure their mixing ratios and
+start the system.
+
 
 ## Adaptive Golf Glove
 
@@ -43,6 +62,8 @@ actuator placement, considering the weight of the base and other components.
 **Tools & Skills:** Rapid prototyping, user-centered design, mechanical
 design, accelerometer testing
 **Date:** Sept. 2025 - Present
+
+<img width="600" height="800" alt="1774301952908" src="https://github.com/user-attachments/assets/8aad0507-c260-4654-ac17-e964b5315ab4" />
 
 ### The Challenge
 
@@ -76,8 +97,6 @@ acceleration with and without the glove through a coded Arduino Uno and sleeve a
 Our testing also includes gathering user feedback on the glove's comfort and usability,
 compromising both qualitative and quantitative data to determine effectiveness.
 
-[Add a photo of the latest prototype and an image comparing earlier designs.]
-
 ### Next Steps
 The new school year brings the challenge of redesigning the current prototype
 due to limited golf glove life, a bulky design along the palm of the hand,
@@ -88,19 +107,31 @@ solving all the current issues.
 Future test work includes refining the design, collecting more testing data,
 reducing manufacturing cost, and seeking feedback from end users.
 
+<img width="1097" height="791" alt="1781054765620" src="https://github.com/user-attachments/assets/5eb666c0-6d74-4323-8813-7f83e78e858e" />
+
 ## Wind Power
 
 **Role:** Member 
 **Organization:** Cal Poly Wind Power 
-**Tools & Skills:** Fusion 360, finite element analysis, process diagrams, 
+**Tools & Skills:** Fusion 360, finite element analysis, process diagrams, manual lathe
 **Date:** May 2025 - Jun. 2026
 
+<img width="1280" height="851" alt="1770007047021" src="https://github.com/user-attachments/assets/68cd5b86-1c6d-48ee-be04-3f4fda7aa411" />
+
+### The Challenge
+The Cal Poly Wind Power team competes in the annual Collegiate Wind Competition by the
+U.S. Department of Energy. This year, I supported the structures team, specifically
+through the tower of the turbine. The goal was to place first in the Western Regional
+(a goal that was accomplished!)
+
+### My Contributions
 I designed an Ethernet port bracket in Fusion 360, considering packaging,
 assembly, and manufacturing constraints. I also supported analysis and
 manufacturing work for the wind turbine project.
 
-[Add a CAD image or photo and explain your individual contribution.]
+
+More projects and information will be added to this page in the future. 
 
 ## Contact
 
-[LinkedIn](YOUR-LINKEDIN-URL)
+[LinkedIn](https://www.linkedin.com/in/andreabautistarocha/)
