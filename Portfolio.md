@@ -32,7 +32,7 @@ four aluminum 80/20 beam legs and the base. Support pieces have been
 designed and printed with PLA and SolidWorks, fixed in place with
 compatible screws.
 
-<img width="500" height="750" alt="6f795602-79d9-4aab-bd1b-f2cddb570325" src="https://github.com/user-attachments/assets/1f3f7609-d4be-44b8-b531-d60296733b9d" />
+<img width="250" height="375" alt="6f795602-79d9-4aab-bd1b-f2cddb570325" src="https://github.com/user-attachments/assets/1f3f7609-d4be-44b8-b531-d60296733b9d" />
 
 ### My Contributions
 
