@@ -8,12 +8,26 @@ and testing. Below are a few projects I've worked on.
 
 ## A+B Injection Molding Project
 
+**Role:** Member
+**Organization:** Cal Poly EMPOWER Student Association  
+**Tools & Skills:** SolidWorks, finite element analysis, rapid prototyping, additive manufacturing
+
+### The Challenge
+
+The Cal Poly EMPOWER biomedical engineering club needs a universally
+adaptable injection molding system that adequately mixes A and B 
+polymers for extrusion into molding units.
+
+### The Big Idea
+
+The system uses linear actuators to push two viscous polymer fluids 
+through a Y-manifold. 
+
 I'm developing a gripping mechanism and exploring a modular fluid-delivery
 system for an A+B injection molding project. The system uses linear actuators
 to push two fluids through a Y-manifold. I investigated frame stability and
 actuator placement, considering the weight of the base and other components.
 
-**Tools & Skills:** SolidWorks, finite element analysis, rapid prototyping, additive manufacturing
 
 [Add a photo or CAD image and more details about your contribution.]
 
