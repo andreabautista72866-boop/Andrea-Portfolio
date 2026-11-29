@@ -10,6 +10,7 @@ honing these skills through classes and projects.
 Outside of class and projects, I enjoy reading, meeting new people,
 solving puzzles and being active. Below are a few projects I've worked on!
 
+
 ## A+B Injection Molding Project
 
 **Role:** Member  
@@ -31,6 +32,8 @@ four aluminum 80/20 beam legs and the base. Support pieces have been
 designed and printed with PLA and SolidWorks, fixed in place with
 compatible screws.
 
+<img width="1440" height="1920" alt="6f795602-79d9-4aab-bd1b-f2cddb570325" src="https://github.com/user-attachments/assets/1f3f7609-d4be-44b8-b531-d60296733b9d" />
+
 ### My Contributions
 
 I'm developing a gripping mechanism and exploring a modular fluid-delivery
@@ -41,6 +44,8 @@ I am also investigating frame stability and actuator placement, considering the
 weight of the base and other components. 
 
 I have also assisted in fluid testing of our current static mixer.
+
+<img width="736" height="432" alt="Screenshot 2026-11-28 232755" src="https://github.com/user-attachments/assets/8a1cc7d4-517d-44d3-934d-70471e493bd4" />
 
 ### Next Steps
 
@@ -54,16 +59,18 @@ the electronics team. In the future, a control panel will be programmed
 where the user can press a few buttons to configure their mixing ratios and
 start the system.
 
+<img width="1361" height="881" alt="ExplodedAssemblyDrawingGrippingMechanism" src="https://github.com/user-attachments/assets/0ca4ed3f-c714-4a40-979e-e8be16c31294" />
+
 
 ## Adaptive Golf Glove
+
+<img width="600" height="800" alt="1774301952908" src="https://github.com/user-attachments/assets/8aad0507-c260-4654-ac17-e964b5315ab4" />
 
 **Role:** Project Co-Lead and Testing Lead  
 **Organization:** Cal Poly EMPOWER Student Association  
 **Tools & Skills:** Rapid prototyping, user-centered design, mechanical
 design, accelerometer testing
 **Date:** Sept. 2025 - Present
-
-<img width="600" height="800" alt="1774301952908" src="https://github.com/user-attachments/assets/8aad0507-c260-4654-ac17-e964b5315ab4" />
 
 ### The Challenge
 
@@ -97,6 +104,9 @@ acceleration with and without the glove through a coded Arduino Uno and sleeve a
 Our testing also includes gathering user feedback on the glove's comfort and usability,
 compromising both qualitative and quantitative data to determine effectiveness.
 
+<img width="4284" height="5712" alt="IMG_0034" src="https://github.com/user-attachments/assets/91a4c55d-d228-45bf-afd9-28d0830aed6f" />
+<img width="1306" height="851" alt="glove_post_glove" src="https://github.com/user-attachments/assets/f5efbc5d-738d-41ad-9811-b1941dd9528a" />
+
 ### Next Steps
 The new school year brings the challenge of redesigning the current prototype
 due to limited golf glove life, a bulky design along the palm of the hand,
@@ -116,8 +126,6 @@ reducing manufacturing cost, and seeking feedback from end users.
 **Tools & Skills:** Fusion 360, finite element analysis, process diagrams, manual lathe
 **Date:** May 2025 - Jun. 2026
 
-<img width="1280" height="851" alt="1770007047021" src="https://github.com/user-attachments/assets/68cd5b86-1c6d-48ee-be04-3f4fda7aa411" />
-
 ### The Challenge
 The Cal Poly Wind Power team competes in the annual Collegiate Wind Competition by the
 U.S. Department of Energy. This year, I supported the structures team, specifically
@@ -129,6 +137,7 @@ I designed an Ethernet port bracket in Fusion 360, considering packaging,
 assembly, and manufacturing constraints. I also supported analysis and
 manufacturing work for the wind turbine project.
 
+<img width="1280" height="851" alt="1770007047021" src="https://github.com/user-attachments/assets/68cd5b86-1c6d-48ee-be04-3f4fda7aa411" />
 
 More projects and information will be added to this page in the future. 
 
