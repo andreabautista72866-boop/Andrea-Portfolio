@@ -9,7 +9,6 @@ honing these skills through classes and projects.
 
 Outside of class and projects, I enjoy reading, meeting new people,
 solving puzzles and being active. Below are a few projects I've worked on!
-<img width="800" height="800" alt="1770093210425" src="https://github.com/user-attachments/assets/6bea79d8-4452-4669-9b85-9d3fb6612833" />
 
 
 ## A+B Injection Molding Project
@@ -33,7 +32,7 @@ four aluminum 80/20 beam legs and the base. Support pieces have been
 designed and printed with PLA and SolidWorks, fixed in place with
 compatible screws.
 
-<img width="1440" height="1920" alt="6f795602-79d9-4aab-bd1b-f2cddb570325" src="https://github.com/user-attachments/assets/1f3f7609-d4be-44b8-b531-d60296733b9d" />
+<img width="440" height="920" alt="6f795602-79d9-4aab-bd1b-f2cddb570325" src="https://github.com/user-attachments/assets/1f3f7609-d4be-44b8-b531-d60296733b9d" />
 
 ### My Contributions
 
