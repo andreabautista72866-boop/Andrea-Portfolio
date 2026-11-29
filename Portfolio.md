@@ -104,7 +104,7 @@ acceleration with and without the glove through a coded Arduino Uno and sleeve a
 Our testing also includes gathering user feedback on the glove's comfort and usability,
 compromising both qualitative and quantitative data to determine effectiveness.
 
-<img width="428" height="571" alt="IMG_0034" src="https://github.com/user-attachments/assets/91a4c55d-d228-45bf-afd9-28d0830aed6f" />
+<img width="214" height="285.5" alt="IMG_0034" src="https://github.com/user-attachments/assets/91a4c55d-d228-45bf-afd9-28d0830aed6f" />
 <img width="425" height="284" alt="glove_post_glove" src="https://github.com/user-attachments/assets/f5efbc5d-738d-41ad-9811-b1941dd9528a" />
 
 ### Next Steps
