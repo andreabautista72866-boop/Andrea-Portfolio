@@ -11,6 +11,7 @@ and testing. Below are a few projects I've worked on!
 **Role:** Member  
 **Organization:** Cal Poly EMPOWER Student Association  
 **Tools & Skills:** SolidWorks, finite element analysis, rapid prototyping, additive manufacturing
+**Date:** Sept. 2026 - Present
 
 ### The Challenge
 
@@ -21,11 +22,15 @@ polymers for extrusion into molding units.
 ### The Big Idea
 
 The system uses linear actuators to push two viscous polymer fluids 
-through a Y-manifold. 
+through a Y-manifold. The system is held with a chassis made up of
+four aluminum 80/20 beam legs and the base. Support pieces have been
+designed and printed with PLA and SolidWorks and fixed in place with
+compatible screws.
+
+### My Contributions
 
 I'm developing a gripping mechanism and exploring a modular fluid-delivery
-system for an A+B injection molding project. The system uses linear actuators
-to push two fluids through a Y-manifold. I investigated frame stability and
+system for the project. Currently, the design has been fully designed I investigated frame stability and
 actuator placement, considering the weight of the base and other components.
 
 
@@ -37,6 +42,7 @@ actuator placement, considering the weight of the base and other components.
 **Organization:** Cal Poly EMPOWER Student Association  
 **Tools & Skills:** Rapid prototyping, user-centered design, mechanical
 design, accelerometer testing
+**Date:** Sept. 2025 - Present
 
 ### The Challenge
 
@@ -83,6 +89,11 @@ Future test work includes refining the design, collecting more testing data,
 reducing manufacturing cost, and seeking feedback from end users.
 
 ## Wind Power
+
+**Role:** Member 
+**Organization:** Cal Poly Wind Power 
+**Tools & Skills:** Fusion 360, finite element analysis, process diagrams, 
+**Date:** May 2025 - Jun. 2026
 
 I designed an Ethernet port bracket in Fusion 360, considering packaging,
 assembly, and manufacturing constraints. I also supported analysis and
