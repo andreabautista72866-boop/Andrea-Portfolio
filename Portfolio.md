@@ -42,6 +42,8 @@ The sliding feature allows the mechanism to accommodate different mold sizes, wh
 
 I modeled the components in SolidWorks and printed them in PLA with 40% infill and six wall loops. To evaluate the design, I conducted a finite element analysis under an idealized axial load. The analysis identified the inner corner of the bracket flange as the critical stress location and estimated a theoretical tensile failure load of 24.85 lbf. Applying a factor of safety of 2 gave an estimated allowable load of 12.43 lbf.
 
+<img width="612" height="762" alt="image" src="https://github.com/user-attachments/assets/45758500-4e5e-4e77-b710-adced7eaacf6" />
+
 This analysis assumed perfect clamping and did not account for friction or slippage. I plan to evaluate the printed mechanism’s fit, adjustability, and resistance to movement, followed by force-gauge testing once the system’s expected operating loads are established.
 
 In addition to the gripping mechanism, I am exploring a modular fluid-delivery system and investigating frame stability and actuator placement, considering the weight of the base and other components. I have also assisted with fluid testing of the current static mixer.
