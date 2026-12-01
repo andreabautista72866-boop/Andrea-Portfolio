@@ -36,14 +36,15 @@ compatible screws.
 
 ### My Contributions
 
-I'm developing a gripping mechanism and exploring a modular fluid-delivery
-system for the project. Currently, the design has been fully designed and printed.
-Analysis is being performed through SolidWorks FEA and force gauge testing to
-determine whether the mechanism is "good enough" for the club's purposes.
-I am also investigating frame stability and actuator placement, considering the 
-weight of the base and other components. 
+I designed and 3D printed an adjustable gripping mechanism to hold injector molds in place during mixing and extrusion. The design uses four two-piece mechanisms, one mounted to each leg of the injector frame. Each mechanism includes a bracket secured to the frame with two screws and a slider that can be adjusted and tightened against the mold.
 
-I have also assisted in fluid testing of our current static mixer.
+The sliding feature allows the mechanism to accommodate different mold sizes, while its position along the frame can be adjusted for different mold heights. I also plan to develop interchangeable slider attachments for different mold shapes.
+
+I modeled the components in SolidWorks and printed them in PLA with 40% infill and six wall loops. To evaluate the design, I conducted a finite element analysis under an idealized axial load. The analysis identified the inner corner of the bracket flange as the critical stress location and estimated a theoretical tensile failure load of 24.85 lbf. Applying a factor of safety of 2 gave an estimated allowable load of 12.43 lbf.
+
+This analysis assumed perfect clamping and did not account for friction or slippage. I plan to evaluate the printed mechanism’s fit, adjustability, and resistance to movement, followed by force-gauge testing once the system’s expected operating loads are established.
+
+In addition to the gripping mechanism, I am exploring a modular fluid-delivery system and investigating frame stability and actuator placement, considering the weight of the base and other components. I have also assisted with fluid testing of the current static mixer.
 
 <img width="500" height="300" alt="Screenshot 2026-11-28 232755" src="https://github.com/user-attachments/assets/8a1cc7d4-517d-44d3-934d-70471e493bd4" />
 
