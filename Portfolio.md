@@ -142,8 +142,9 @@ manufacturing work for the wind turbine project.
 
 <img width="427" height="284" alt="1770007047021" src="https://github.com/user-attachments/assets/68cd5b86-1c6d-48ee-be04-3f4fda7aa411" />
 
-More projects and information will be added to this page in the future. 
 
-## Contact
+More projects and information will be added to this page in the future. Thank you for reading!
+
+## Check out my contacts!
 
 [LinkedIn](https://www.linkedin.com/in/andreabautistarocha/)
