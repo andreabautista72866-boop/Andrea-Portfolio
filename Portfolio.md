@@ -131,7 +131,7 @@ reducing manufacturing cost, and seeking feedback from end users.
 
 ### The Challenge
 The Cal Poly Wind Power team competes in the annual Collegiate Wind Competition by the
-U.S. Department of Energy. This year, I supported the structures team, specifically
+U.S. Department of Energy. Last year, I supported the structures team, specifically
 through the tower of the turbine. The goal was to place first in the Western Regional
 (a goal that was accomplished!)
 
