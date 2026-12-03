@@ -64,6 +64,30 @@ start the system.
 
 <img width="500" height="325" alt="ExplodedAssemblyDrawingGrippingMechanism" src="https://github.com/user-attachments/assets/0ca4ed3f-c714-4a40-979e-e8be16c31294" />
 
+## Rush Hour Delivery! Robotics Lab Design
+
+**Role:** Researcher
+**Organization:** Cal Poly BEACoNs Research Program
+**Tools & Skills:** Robotics, Arduino Alvik, educational design, prototyping, research
+**Date:** Nov. 2025 - Jun. 2026
+
+### The Challenge
+
+Students surveyed in Cal Poly’s Engineering Possibilities in College (EPIC) program showed strong interest in engineering among Latine/x students. Our project explored how a robotics lab could encourage engagement, a sense of belonging, and an engineering identity among high school students.
+
+### The Big Idea
+
+We developed Rush Hour Delivery, a robotics lab centered on community-focused problem solving. Students follow a storyline based on either a community care initiative or a panadería and festival. Working in groups, they program an Arduino Alvik robot to deliver objects across a student-built map with obstacles.
+
+The challenge asks students to consider speed, payload capacity, and delivery method as they test and refine their designs. Teams earn points based on the difficulty of the objects they successfully deliver.
+
+### My Contributions
+
+As part of the project team, I helped develop an educational robotics activity that combines programming, prototyping, and iterative design. We used research on engineering interest and self-efficacy to inform the lab, incorporating bilingual language, storytelling, hands-on experimentation, and game elements.
+
+The lab design included 3D-printed delivery objects, obstacles, and cargo attachments with different advantages and limitations. Students use these components to explore design tradeoffs and improve their robot’s delivery performance.
+
+The team prepared the lab for implementation during EPIC high school sessions. Another set of researchers continued with evaluating its effectiveness using student surveys, interviews, and counselor observations.
 
 ## Adaptive Golf Glove
 
