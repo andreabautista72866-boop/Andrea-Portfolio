@@ -26,7 +26,7 @@ polymers for extrusion into molding units.
 
 ### The Big Idea
 
-The system uses linear actuators to push two viscous polymer fluids 
+The system uses linear actuators to push two viscous, silicon, polymer fluids 
 through a Y-manifold joint. The system is held with a chassis made up of
 four aluminum 80/20 beam legs and the base. Support pieces have been
 designed and printed with PLA and SolidWorks, fixed in place with
